@@ -20,12 +20,20 @@ st.set_page_config(
 
 st.markdown("""
 <style>
-    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@600;700&display=swap');
+    html, body, p, span, div, label, input, select, textarea, button,
+    [data-testid="stMarkdownContainer"], [data-testid="stWidgetLabel"],
+    [data-baseweb="select"], [data-baseweb="input"], .stCaption {
+        font-family: 'DM Sans', sans-serif !important;
+    }
 
-    html, body, [class*="css"], .stApp {
-        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    .stApp {
         background-color: #FAF7F2;
         color: #121212;
+    }
+
+    h1, h2, h3, .artwhere-title, .section-label, .metric-num, .metric-num-orange {
+        font-family: 'Space Grotesk', sans-serif !important;
     }
 
     h1, h2, h3, .artwhere-title, .section-label, .metric-num, .metric-num-orange {
