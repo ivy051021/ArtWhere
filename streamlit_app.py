@@ -3,7 +3,7 @@ import json
 import pandas as pd
 import pydeck as pdk
 import streamlit as st
-from pydantic import BaseModel, ValidationError
+from pydantic import BaseModel
 from google import genai
 from google.genai import types
 
@@ -18,8 +18,6 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-# Google Fonts: 'Space Grotesk' (Bauhaus-inspired geometric display font)
-# + 'Plus Jakarta Sans' (crisp editorial body font)
 st.markdown("""
 <style>
     @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap');
@@ -40,7 +38,6 @@ st.markdown("""
         max-width: 1320px;
     }
 
-    /* Bauhaus-framed top header banner */
     .artwhere-header {
         background-color: #FAF7F2;
         border: 2.5px solid #121212;
@@ -72,7 +69,6 @@ st.markdown("""
         vertical-align: middle;
     }
 
-    /* Section headers with geometric accent bar */
     .section-label {
         font-size: 1.15rem;
         font-weight: 700;
@@ -84,7 +80,6 @@ st.markdown("""
         letter-spacing: -0.01em;
     }
 
-    /* Metric strip cards */
     .metric-box {
         background-color: #F1ECE3;
         border: 2px solid #121212;
@@ -111,7 +106,6 @@ st.markdown("""
         letter-spacing: 0.05em;
     }
 
-    /* Primary action button styled in Klein Blue with crisp black frame */
     div.stButton > button[kind="primary"] {
         font-family: 'Space Grotesk', sans-serif !important;
         background-color: #0625C8 !important;
@@ -132,7 +126,6 @@ st.markdown("""
         box-shadow: 3px 3px 0px #121212 !important;
     }
 
-    /* Structured AI Viewing Guide Card */
     .guide-card {
         background-color: #FFFFFF;
         border: 2.5px solid #121212;
@@ -165,7 +158,6 @@ st.markdown("""
         margin-bottom: 14px;
     }
 
-    /* Private collection warning banner */
     .private-banner {
         background-color: #FFF3EE;
         border: 2px solid #E84A1B;
@@ -193,32 +185,14 @@ if "last_byok" not in st.session_state:
     st.session_state["last_byok"] = ""
 
 # ---------------------------------------------------------------------------
-# 3. Dual-Path Viewing Guide Engine (Gemini Live + Rule-Based Fallback)
+# 3. Dual-Path Viewing Guide Engine
 # ---------------------------------------------------------------------------
 def demo_guide_engine(work: dict, other_works: list[str]) -> ViewingGuide:
     if work["is_private_collection"]:
-        return ViewingGuide(
-            viewing_highlight=(
-                f"'{work['title']}' is currently held in a private collection, "
-                f"so public in-person viewing is unavailable."
-            ),
-            historical_note=(
-                f"Created by {work['artist']} ({work['movement']}), this masterpiece remains "
-                f"an essential milestone in the artist's documented oeuvre."
-            ),
-            city_route_tip=(
-                "Because this work is not open to the public, choose any 'Open' museum work "
-                "from the collection table to plan a visitable itinerary."
-            ),
-        )
+        h_text = f"'{work['title']}' is currently held in a private collection, so public in-person viewing is unavailable."
+        n_text = f"Created by {work['artist']} ({work['movement']}), this masterpiece remains an essential milestone in the artist's documented oeuvre."
+        c_text = "Because this work is not open to the public, choose any 'Open' museum work from the collection table to plan a visitable itinerary."
+        return ViewingGuide(viewing_highlight=h_text, historical_note=n_text, city_route_tip=c_text)
+
     others_str = ", ".join(other_works[:2]) if other_works else "other regional masterpieces"
-    return ViewingGuide(
-        viewing_highlight=(
-            f"Focus on {work['artist']}'s signature {work['movement']} brushwork, "
-            f"light modulation, and spatial framing in '{work['title']}'."
-        ),
-        historical_note=(
-            f"Painted at a pivotal stage of {work['artist']}'s career, this canvas "
-            f"exemplifies the visual breakthroughs of {work['movement']}."
-        ),
-        city_route_tip=(
+    h_text = f"Focus on {work['artist']}'s signature {work['movement']} brushwork, light modulation, and spatial framing in '{work['title']}'."
