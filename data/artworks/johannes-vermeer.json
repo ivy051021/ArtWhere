@@ -1,0 +1,41 @@
+[
+  {
+    "wikidata_id": "Q185372",
+    "title": "Girl with a Pearl Earring",
+    "artist": "Johannes Vermeer",
+    "movement": "Dutch Golden Age",
+    "museum": "Mauritshuis",
+    "is_private_collection": false,
+    "city": "The Hague",
+    "country": "Netherlands",
+    "latitude": 52.0804,
+    "longitude": 4.3143,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/480px-1665_Girl_with_a_Pearl_Earring.jpg"
+  },
+  {
+    "wikidata_id": "Q167605",
+    "title": "The Milkmaid",
+    "artist": "Johannes Vermeer",
+    "movement": "Dutch Golden Age",
+    "museum": "Rijksmuseum",
+    "is_private_collection": false,
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "latitude": 52.36,
+    "longitude": 4.8852,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg/480px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg"
+  },
+  {
+    "wikidata_id": "Q698487",
+    "title": "The Concert",
+    "artist": "Johannes Vermeer",
+    "movement": "Dutch Golden Age",
+    "museum": "Isabella Stewart Gardner Museum (Stolen / Unlocated)",
+    "is_private_collection": true,
+    "city": null,
+    "country": null,
+    "latitude": null,
+    "longitude": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Johannes_Vermeer_-_The_Concert_-_Google_Art_Project.jpg/480px-Johannes_Vermeer_-_The_Concert_-_Google_Art_Project.jpg"
+  }
+]

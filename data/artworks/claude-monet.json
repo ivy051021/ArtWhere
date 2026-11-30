@@ -1,0 +1,67 @@
+[
+  {
+    "wikidata_id": "Q152509",
+    "title": "Impression, Sunrise",
+    "artist": "Claude Monet",
+    "movement": "Impressionism",
+    "museum": "Musée Marmottan Monet",
+    "is_private_collection": false,
+    "city": "Paris",
+    "country": "France",
+    "latitude": 48.8593,
+    "longitude": 2.2672,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/640px-Monet_-_Impression%2C_Sunrise.jpg"
+  },
+  {
+    "wikidata_id": "Q151047",
+    "title": "Water Lilies (Nymphéas)",
+    "artist": "Claude Monet",
+    "movement": "Impressionism",
+    "museum": "Musée de l'Orangerie",
+    "is_private_collection": false,
+    "city": "Paris",
+    "country": "France",
+    "latitude": 48.8638,
+    "longitude": 2.3227,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg/640px-Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg"
+  },
+  {
+    "wikidata_id": "Q153988",
+    "title": "Woman with a Parasol",
+    "artist": "Claude Monet",
+    "movement": "Impressionism",
+    "museum": "National Gallery of Art",
+    "is_private_collection": false,
+    "city": "Washington, D.C.",
+    "country": "United States",
+    "latitude": 38.8913,
+    "longitude": -77.02,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg/480px-Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg"
+  },
+  {
+    "wikidata_id": "Q152845",
+    "title": "Haystacks (End of Summer)",
+    "artist": "Claude Monet",
+    "movement": "Impressionism",
+    "museum": "Art Institute of Chicago",
+    "is_private_collection": false,
+    "city": "Chicago",
+    "country": "United States",
+    "latitude": 41.8796,
+    "longitude": -87.6237,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg/640px-Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg"
+  },
+  {
+    "wikidata_id": "Q19911675",
+    "title": "Meules (Private Series)",
+    "artist": "Claude Monet",
+    "movement": "Impressionism",
+    "museum": "Private collection",
+    "is_private_collection": true,
+    "city": null,
+    "country": null,
+    "latitude": null,
+    "longitude": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg/640px-Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "wikidata_id": "Q12418",
+    "title": "Mona Lisa",
+    "artist": "Leonardo da Vinci",
+    "movement": "High Renaissance",
+    "museum": "Louvre Museum",
+    "is_private_collection": false,
+    "city": "Paris",
+    "country": "France",
+    "latitude": 48.8606,
+    "longitude": 2.3376,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/480px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"
+  },
+  {
+    "wikidata_id": "Q128910",
+    "title": "The Last Supper",
+    "artist": "Leonardo da Vinci",
+    "movement": "High Renaissance",
+    "museum": "Santa Maria delle Grazie",
+    "is_private_collection": false,
+    "city": "Milan",
+    "country": "Italy",
+    "latitude": 45.4659,
+    "longitude": 9.1709,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/%C3%9Altima_Cena_-_Da_Vinci_5.jpg/640px-%C3%9Altima_Cena_-_Da_Vinci_5.jpg"
+  },
+  {
+    "wikidata_id": "Q152874",
+    "title": "Salvator Mundi",
+    "artist": "Leonardo da Vinci",
+    "movement": "High Renaissance",
+    "museum": "Private collection",
+    "is_private_collection": true,
+    "city": null,
+    "country": null,
+    "latitude": null,
+    "longitude": null,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Leonardo_da_Vinci%2C_Salvator_Mundi%2C_c.1500%2C_oil_on_walnut%2C_45.4_%C3%97_65.6_cm.jpg/480px-Leonardo_da_Vinci%2C_Salvator_Mundi%2C_c.1500%2C_oil_on_walnut%2C_45.4_%C3%97_65.6_cm.jpg"
+  },
+  {
+    "wikidata_id": "Q217126",
+    "title": "Lady with an Ermine",
+    "artist": "Leonardo da Vinci",
+    "movement": "High Renaissance",
+    "museum": "Czartoryski Museum",
+    "is_private_collection": false,
+    "city": "Kraków",
+    "country": "Poland",
+    "latitude": 50.0647,
+    "longitude": 19.9399,
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg/480px-Lady_with_an_Ermine_-_Leonardo_da_Vinci_-_Google_Art_Project.jpg"
+  }
+]
