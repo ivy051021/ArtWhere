@@ -215,9 +215,20 @@ def generate_ai_guide(work: dict, other_works: list[str], api_key: str) -> tuple
         f"Do not guess opening hours or ticket prices. Keep total text under 100 words."
     )
     client = genai.Client(api_key=api_key.strip())
-    candidate_models = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"]
-    last_err = ""
+    candidate_models = ["gemini-3-flash-preview", "gemini-2.5-flash"]
+    try:
+        available = [
+            m.name.replace("models/", "")
+            for m in client.models.list()
+            if "flash" in m.name.lower() and "image" not in m.name.lower() and "audio" not in m.name.lower()
+        ]
+        for m_name in available:
+            if m_name not in candidate_models:
+                candidate_models.append(m_name)
+    except Exception:
+        pass
 
+    last_err = ""
     for model_name in candidate_models:
         try:
             response = client.models.generate_content(
