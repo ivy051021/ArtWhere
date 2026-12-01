@@ -1,7 +1,7 @@
 import os
 import json
 import pandas as pd
-import pydeck as pdk
+import plotly.express as px
 import streamlit as st
 from pydantic import BaseModel
 from google import genai
@@ -342,30 +342,38 @@ with left_col:
     map_df = df[(~df["is_private_collection"]) & df["latitude"].notna() & df["longitude"].notna()].copy()
 
     if not map_df.empty:
-        layer = pdk.Layer(
-            "ScatterplotLayer",
-            data=map_df,
-            get_position="[longitude, latitude]",
-            get_fill_color=[232, 74, 27, 225],
-            get_line_color=[6, 37, 200, 255],
-            line_width_min_pixels=2,
-            stroked=True,
-            get_radius=140000,
-            radius_min_pixels=8,
-            radius_max_pixels=22,
-            pickable=True,
+        fig = px.scatter_geo(
+            map_df,
+            lat="latitude",
+            lon="longitude",
+            hover_name="title",
+            hover_data={"museum": True, "city": True, "country": True, "latitude": False, "longitude": False},
         )
-        view_state = pdk.ViewState(
-            latitude=float(map_df["latitude"].mean()),
-            longitude=float(map_df["longitude"].mean()),
-            zoom=1.35,
-            pitch=0,
+        fig.update_traces(
+            marker=dict(size=14, color="#E84A1B", line=dict(width=2.5, color="#0625C8"), opacity=0.92),
+            hovertemplate="<b>%{hovertext}</b><br>%{customdata[0]}<br><i>%{customdata[1]}, %{customdata[2]}</i><extra></extra>",
         )
-        tooltip = {
-            "html": "<b>{title}</b><br/>{museum}<br/><i>{city}, {country}</i>",
-            "style": {"backgroundColor": "#121212", "color": "#FAF7F2", "border": "2px solid #0625C8", "fontSize": "12px"},
-        }
-        st.pydeck_chart(pdk.Deck(layers=[layer], initial_view_state=view_state, tooltip=tooltip, map_style="light"), use_container_width=True)
+        fig.update_geos(
+            projection_type="natural earth",
+            showcountries=True,
+            countrycolor="#D6CFC2",
+            showcoastlines=True,
+            coastlinecolor="#BDB5A6",
+            showland=True,
+            landcolor="#EFECE6",
+            showocean=True,
+            oceancolor="#FAF7F2",
+            bgcolor="#FAF7F2",
+            lataxis_range=[-45, 70],
+            lonaxis_range=[-130, 150],
+        )
+        fig.update_layout(
+            margin=dict(l=0, r=0, t=0, b=0),
+            height=430,
+            paper_bgcolor="#FAF7F2",
+            plot_bgcolor="#FAF7F2",
+        )
+        st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
     else:
         st.info("No public museum coordinates available to plot for this selection.")
 
