@@ -3,24 +3,36 @@
     "slug": "vincent-van-gogh",
     "label": "Vincent van Gogh",
     "movement": "Post-Impressionism",
-    "count": 8
+    "count": 13
   },
   {
     "slug": "claude-monet",
     "label": "Claude Monet",
     "movement": "Impressionism",
-    "count": 5
+    "count": 14
   },
   {
     "slug": "leonardo-da-vinci",
     "label": "Leonardo da Vinci",
     "movement": "High Renaissance",
-    "count": 4
+    "count": 15
   },
   {
     "slug": "johannes-vermeer",
     "label": "Johannes Vermeer",
     "movement": "Dutch Golden Age",
-    "count": 3
+    "count": 14
+  },
+  {
+    "slug": "rembrandt",
+    "label": "Rembrandt van Rijn",
+    "movement": "Dutch Golden Age",
+    "count": 15
+  },
+  {
+    "slug": "impressionism",
+    "label": "Impressionism (Movement)",
+    "movement": "Impressionism",
+    "count": 14
   }
 ]
