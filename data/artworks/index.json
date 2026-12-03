@@ -3,7 +3,7 @@
     "slug": "vincent-van-gogh",
     "label": "Vincent van Gogh",
     "movement": "Post-Impressionism",
-    "count": 15
+    "count": 13
   },
   {
     "slug": "claude-monet",
@@ -27,7 +27,7 @@
     "slug": "rembrandt",
     "label": "Rembrandt van Rijn",
     "movement": "Dutch Golden Age",
-    "count": 14
+    "count": 15
   },
   {
     "slug": "impressionism",

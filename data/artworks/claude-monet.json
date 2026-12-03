@@ -65,19 +65,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monet%20-%20Meadow%20at%20Giverny%2C%201886.jpg"
   },
   {
-    "wikidata_id": "Q20809478",
-    "title": "Path on the Island of Saint Martin, Vétheuil",
-    "artist": "Claude Monet",
-    "movement": "Impressionism",
-    "museum": "Philadelphia Museum of Art",
-    "is_private_collection": false,
-    "city": "Philadelphia County",
-    "country": "United States",
-    "latitude": 39.965833333,
-    "longitude": -75.181388888,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Path%20at%20Saint%20Martin%2001.JPG"
-  },
-  {
     "wikidata_id": "Q20538920",
     "title": "Charing Cross Bridge (overcast day), 1900",
     "artist": "Claude Monet",
@@ -169,19 +156,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20Poppy%20Field%20in%20a%20Hollow%20near%20Giverny%20-%20Google%20Art%20Project.jpg"
   },
   {
-    "wikidata_id": "Q20809476",
-    "title": "Morning Haze",
-    "artist": "Claude Monet",
-    "movement": "Impressionism",
-    "museum": "Philadelphia Museum of Art",
-    "is_private_collection": false,
-    "city": "Philadelphia County",
-    "country": "United States",
-    "latitude": 39.965833333,
-    "longitude": -75.181388888,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haze%20Philadelphia%2002.JPG"
-  },
-  {
     "wikidata_id": "Q20267465",
     "title": "Waterloo Bridge, Sunlight Effect",
     "artist": "Claude Monet",
@@ -193,5 +167,31 @@
     "latitude": 41.879444444,
     "longitude": -87.623888888,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monet%20-%20Waterloo%20Bridge%2C%20Sunlight%20Effect%2C%201903.jpg"
+  },
+  {
+    "wikidata_id": "Q20809481",
+    "title": "The Grande Creuse at Pont de Vervy",
+    "artist": "Claude Monet",
+    "movement": "Impressionism",
+    "museum": "Philadelphia Museum of Art",
+    "is_private_collection": false,
+    "city": "Philadelphia",
+    "country": "United States",
+    "latitude": 39.965833333,
+    "longitude": -75.181388888,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monet%20-%20The%20Grande%20Creuse%20at%20Pont%20de%20Vervy%2C%201889.jpg"
+  },
+  {
+    "wikidata_id": "Q20809479",
+    "title": "Poplars on the Bank of the Epte River",
+    "artist": "Claude Monet",
+    "movement": "Impressionism",
+    "museum": "Philadelphia Museum of Art",
+    "is_private_collection": false,
+    "city": "Philadelphia",
+    "country": "United States",
+    "latitude": 39.965833333,
+    "longitude": -75.181388888,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Poplars%20on%20the%20Bank%20of%20the%20Epte%20River%20%28Claude%20Monet%2C%201891%29.jpg"
   }
 ]
