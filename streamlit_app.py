@@ -314,7 +314,7 @@ with ctrl2:
 slug = label_to_slug[selected_label]
 with open(f"data/artworks/{slug}.json", "r", encoding="utf-8") as f:
     artworks = json.load(f)
-    for w in artworks:
+for w in artworks:
     if isinstance(w.get("museum"), str) and "well-known/genid" in w["museum"]:
         w["museum"] = "Private / Unlisted Collection"
         w["is_private_collection"] = True
