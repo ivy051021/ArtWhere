@@ -10,7 +10,7 @@
     "country": "United States",
     "latitude": 40.7614,
     "longitude": -73.9776,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
   },
   {
     "wikidata_id": "Q19835871",
@@ -199,12 +199,12 @@
     "title": "Self-Portrait With a Bandaged Ear",
     "artist": "Vincent van Gogh",
     "movement": "Post-Impressionism",
-    "museum": "http://www.wikidata.org/.well-known/genid/a385631bd951e4e90f19b8a495881829",
+    "museum": "The Courtauld Gallery",
     "is_private_collection": false,
-    "city": null,
-    "country": null,
-    "latitude": null,
-    "longitude": null,
+    "city": "London",
+    "country": "United Kingdom",
+    "latitude": 51.5111,
+    "longitude": -0.1171,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Selbstbildnis%20mit%20verbundenem%20Ohr%20und%20Pfeife.jpeg"
   }
 ]
