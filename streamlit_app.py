@@ -403,8 +403,8 @@ for w in artworks:
     if isinstance(w.get("museum"), str) and "well-known/genid" in w["museum"]:
         w["museum"] = "Private / Unlisted Collection"
         w["is_private_collection"] = True
-    w["thumb_url"] = to_proxy_image(w.get("image_url"), width=180)
-    w["hd_image_url"] = to_proxy_image(w.get("image_url"), width=900)
+    w["thumb_url"] = w.get("image_url")
+    w["hd_image_url"] = w.get("image_url")
 
 df = pd.DataFrame(artworks)
 df["STATUS"] = df["is_private_collection"].apply(lambda x: "Closed (Private)" if x else "Open")
@@ -518,16 +518,16 @@ with preview_col:
         else f"{active_work['museum']} · {active_work['city'] or 'Location Unlisted'}"
     )
     if hd_url:
-        st.markdown(
-            f'<div class="artwork-frame">'
-            f'<img src="{hd_url}" alt="{active_work["title"]}" />'
-            f'<div class="artwork-meta-caption">'
-            f'<strong>{active_work["title"]}</strong><br/>'
-            f'<span style="color:#0625C8; font-weight:600;">{active_work["artist"]}</span> · {active_work["movement"]}<br/>'
-            f'<span style="color:#3F3D3A; font-size:0.84rem;">📍 {location_label}</span>'
-            f'</div></div>',
-            unsafe_allow_html=True,
-        )
+        with st.container(border=True):
+            st.image(hd_url, use_container_width=True)
+            st.markdown(
+                f'<div class="artwork-meta-caption">'
+                f'<strong>{active_work["title"]}</strong><br/>'
+                f'<span style="color:#0625C8; font-weight:600;">{active_work["artist"]}</span> · {active_work["movement"]}<br/>'
+                f'<span style="color:#3F3D3A; font-size:0.84rem;">📍 {location_label}</span>'
+                f'</div>',
+                unsafe_allow_html=True,
+            )
     else:
         st.markdown(
             f'<div class="artwork-placeholder">'
