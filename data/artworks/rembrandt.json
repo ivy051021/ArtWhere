@@ -13,6 +13,19 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20an%20Old%20Woman%20%28Rembrandt%20Harmensz.%20van%20Rijn%29%20-%20Nationalmuseum%20-%2017585.tif"
   },
   {
+    "wikidata_id": "Q18688868",
+    "title": "Self-Portrait with a Velvet Beret and a Fur Collar",
+    "artist": "Rembrandt van Rijn",
+    "movement": "Dutch Golden Age",
+    "museum": "Gemäldegalerie",
+    "is_private_collection": false,
+    "city": "Bezirk Mitte",
+    "country": "Germany",
+    "latitude": 52.508611111,
+    "longitude": 13.364722222,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20-%20Self-Portrait%20with%20Velvet%20Beret%20-%20Google%20Art%20Project.jpg"
+  },
+  {
     "wikidata_id": "Q18601047",
     "title": "Portrait of a young woman in profile",
     "artist": "Rembrandt van Rijn",
@@ -102,19 +115,6 @@
     "latitude": 59.328611111,
     "longitude": 18.078055555,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/St%20Peter%20%28Rembrandt%20Harmensz.%20van%20Rijn%29%20-%20Nationalmuseum%20-%2018352.tif"
-  },
-  {
-    "wikidata_id": "Q18688868",
-    "title": "Self-Portrait with a Velvet Beret and a Fur Collar",
-    "artist": "Rembrandt van Rijn",
-    "movement": "Dutch Golden Age",
-    "museum": "Gemäldegalerie",
-    "is_private_collection": false,
-    "city": "Bezirk Mitte",
-    "country": "Germany",
-    "latitude": 52.508611111,
-    "longitude": 13.364722222,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20-%20Self-Portrait%20with%20Velvet%20Beret%20-%20Google%20Art%20Project.jpg"
   },
   {
     "wikidata_id": "Q19421160",
