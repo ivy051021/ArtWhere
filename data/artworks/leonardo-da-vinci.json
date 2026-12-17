@@ -143,19 +143,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%281452-1519%29%20%28copy%20after%29%20-%20The%20Last%20Supper%20-%20PCF31%20-%20Harris%20Manchester%20College.jpg"
   },
   {
-    "wikidata_id": "Q1267893",
-    "title": "Ginevra de' Benci",
-    "artist": "Leonardo da Vinci",
-    "movement": "High Renaissance",
-    "museum": "Q214867",
-    "is_private_collection": false,
-    "city": "Washington, D.C.",
-    "country": "United States",
-    "latitude": 38.891388888,
-    "longitude": -77.02,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginevra%20de%27%20Benci%20-%20National%20Gallery%20of%20Art.jpg"
-  },
-  {
     "wikidata_id": "Q972196",
     "title": "Saint Jerome in the Wilderness",
     "artist": "Leonardo da Vinci",
@@ -193,5 +180,18 @@
     "latitude": 45.46972222,
     "longitude": 9.18027778,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/6.2%201980-1990%20Saporetti%20angolo%20sud.jpg"
+  },
+  {
+    "wikidata_id": "Q11935346",
+    "title": "Virgin of the Rocks",
+    "artist": "Leonardo da Vinci",
+    "movement": "High Renaissance",
+    "museum": "Department of Paintings of the Louvre",
+    "is_private_collection": false,
+    "city": null,
+    "country": "France",
+    "latitude": 48.861111,
+    "longitude": 2.335833,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20Da%20Vinci%20-%20Vergine%20delle%20Rocce%20%28Louvre%29.jpg"
   }
 ]

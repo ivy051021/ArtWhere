@@ -1,5 +1,18 @@
 [
   {
+    "wikidata_id": "Q914984",
+    "title": "A Lady Writing a Letter",
+    "artist": "Johannes Vermeer",
+    "movement": "Dutch Golden Age",
+    "museum": "National Gallery of Art",
+    "is_private_collection": false,
+    "city": "Washington, D.C.",
+    "country": "United States",
+    "latitude": 38.891388888,
+    "longitude": -77.02,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Lady%20Writing%20by%20Johannes%20Vermeer%2C%201665-6.png"
+  },
+  {
     "wikidata_id": "Q1169395",
     "title": "The Concert",
     "artist": "Johannes Vermeer",
@@ -102,19 +115,6 @@
     "latitude": 52.080388888,
     "longitude": 4.314305555,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20View%20of%20Delft%20-%2092%20-%20Mauritshuis.jpg"
-  },
-  {
-    "wikidata_id": "Q969367",
-    "title": "Woman Holding a Balance",
-    "artist": "Johannes Vermeer",
-    "movement": "Dutch Golden Age",
-    "museum": "Q214867",
-    "is_private_collection": false,
-    "city": "Washington, D.C.",
-    "country": "United States",
-    "latitude": 38.891388888,
-    "longitude": -77.02,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20Woman%20Holding%20a%20Balance%20-%20Google%20Art%20Project.jpg"
   },
   {
     "wikidata_id": "Q166937",
