@@ -91,6 +91,19 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Vermeer%20-%20The%20Art%20of%20Painting%20-%20Google%20Art%20Project.jpg"
   },
   {
+    "wikidata_id": "Q641666",
+    "title": "Lady Writing a Letter with her Maid",
+    "artist": "Johannes Vermeer",
+    "movement": "Dutch Golden Age",
+    "museum": "National Gallery of Ireland",
+    "is_private_collection": false,
+    "city": "Dublin City",
+    "country": "Ireland",
+    "latitude": 53.34091,
+    "longitude": -6.25255,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Woman%20writing%20a%20letter%2C%20with%20her%20maid%2C%20by%20Johannes%20Vermeer.jpg"
+  },
+  {
     "wikidata_id": "Q523974",
     "title": "View of Delft",
     "artist": "Johannes Vermeer",
@@ -128,19 +141,6 @@
     "latitude": 35.7153567,
     "longitude": 139.7758498,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vermeer%20saint%20praxedis.jpg"
-  },
-  {
-    "wikidata_id": "Q641666",
-    "title": "Lady Writing a Letter with her Maid",
-    "artist": "Johannes Vermeer",
-    "movement": "Dutch Golden Age",
-    "museum": "National Gallery of Ireland",
-    "is_private_collection": false,
-    "city": "Dublin City",
-    "country": "Republic of Ireland",
-    "latitude": 53.34091,
-    "longitude": -6.25255,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Woman%20writing%20a%20letter%2C%20with%20her%20maid%2C%20by%20Johannes%20Vermeer.jpg"
   },
   {
     "wikidata_id": "Q4660880",
