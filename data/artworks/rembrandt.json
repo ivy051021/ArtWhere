@@ -52,19 +52,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%2C%20autoritratto%20col%20tocco%20su%20sfondo%20architettonico%2C%201639%2002.jpg"
   },
   {
-    "wikidata_id": "Q18688868",
-    "title": "Self-Portrait with a Velvet Beret and a Fur Collar",
-    "artist": "Rembrandt van Rijn",
-    "movement": "Dutch Golden Age",
-    "museum": "Gemäldegalerie",
-    "is_private_collection": false,
-    "city": "Mitte",
-    "country": "Germany",
-    "latitude": 52.508611111,
-    "longitude": 13.364722222,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20-%20Self-Portrait%20with%20Velvet%20Beret%20-%20Google%20Art%20Project.jpg"
-  },
-  {
     "wikidata_id": "Q19844627",
     "title": "Self portrait with black baret and golden chain",
     "artist": "Rembrandt van Rijn",
@@ -180,5 +167,18 @@
     "latitude": 40.779444444,
     "longitude": -73.963333333,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Standard%20Bearer%20%28Floris%20Soop%2C%201604%E2%80%931657%29%2C%20by%20Rembrandt%20van%20Rijn.jpg"
+  },
+  {
+    "wikidata_id": "Q18225459",
+    "title": "Portrait of a Lady with a Lap Dog",
+    "artist": "Rembrandt van Rijn",
+    "movement": "Dutch Golden Age",
+    "museum": "Art Gallery of Ontario",
+    "is_private_collection": false,
+    "city": "Toronto",
+    "country": "Canada",
+    "latitude": 43.653611111,
+    "longitude": -79.392777777,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20Harmensz%20van%20Rijn%20-%20Portrait%20of%20a%20Lady%20with%20a%20Lap%20Dog%20-%20Google%20Art%20Project.jpg"
   }
 ]

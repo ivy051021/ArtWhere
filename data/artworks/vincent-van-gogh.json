@@ -117,6 +117,19 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Olive%20grove%20-%20Google%20Art%20Project.jpg"
   },
   {
+    "wikidata_id": "Q20198643",
+    "title": "Chestnuts and Pears",
+    "artist": "Vincent van Gogh",
+    "movement": "Post-Impressionism",
+    "museum": "Fine Arts Museums of San Francisco",
+    "is_private_collection": false,
+    "city": "San Francisco",
+    "country": "United States",
+    "latitude": 37.7715,
+    "longitude": -122.468694444,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20Still%20Life%20with%20Fruit%20and%20Chestnuts%20%28c.%201886%29.jpg"
+  },
+  {
     "wikidata_id": "Q19904856",
     "title": "Roses",
     "artist": "Vincent van Gogh",
@@ -180,18 +193,5 @@
     "latitude": 52.358333333,
     "longitude": 4.881111111,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mand%20met%20hyacintbollen%20-%20s0063V1962%20-%20Van%20Gogh%20Museum.jpg"
-  },
-  {
-    "wikidata_id": "Q19836180",
-    "title": "Orchard in Blossom",
-    "artist": "Vincent van Gogh",
-    "movement": "Post-Impressionism",
-    "museum": "Van Gogh Museum",
-    "is_private_collection": false,
-    "city": "Amsterdam",
-    "country": "Netherlands",
-    "latitude": 52.358333333,
-    "longitude": 4.881111111,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bloeiende%20boomgaard%20-%20s0038V1962%20-%20Van%20Gogh%20Museum.jpg"
   }
 ]
