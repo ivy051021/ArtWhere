@@ -143,6 +143,19 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%281452-1519%29%20%28copy%20after%29%20-%20The%20Last%20Supper%20-%20PCF31%20-%20Harris%20Manchester%20College.jpg"
   },
   {
+    "wikidata_id": "Q3829345",
+    "title": "Leda and the Swan",
+    "artist": "Leonardo da Vinci",
+    "movement": "High Renaissance",
+    "museum": "Uffizi Gallery",
+    "is_private_collection": false,
+    "city": "Florence",
+    "country": "Italy",
+    "latitude": 43.768333333,
+    "longitude": 11.255277777,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leda%20Melzi%20Uffizi.jpg"
+  },
+  {
     "wikidata_id": "Q972196",
     "title": "Saint Jerome in the Wilderness",
     "artist": "Leonardo da Vinci",
@@ -156,32 +169,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%E2%80%94%20Jerome.jpg"
   },
   {
-    "wikidata_id": "Q1059211",
-    "title": "The Baptism of Christ",
-    "artist": "Leonardo da Vinci",
-    "movement": "High Renaissance",
-    "museum": "Uffizi Gallery",
-    "is_private_collection": false,
-    "city": "borough 1",
-    "country": "Italy",
-    "latitude": 43.768333333,
-    "longitude": 11.255277777,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Verrocchio%20and%20Leonardo%2C%20Baptism%20of%20Christ%2C%20c1470-75%2C%20Uffizi.jpg"
-  },
-  {
-    "wikidata_id": "Q3800774",
-    "title": "Sala delle Asse",
-    "artist": "Leonardo da Vinci",
-    "movement": "High Renaissance",
-    "museum": "Pinacoteca del Castello Sforzesco",
-    "is_private_collection": false,
-    "city": "Milan",
-    "country": "Italy",
-    "latitude": 45.46972222,
-    "longitude": 9.18027778,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/6.2%201980-1990%20Saporetti%20angolo%20sud.jpg"
-  },
-  {
     "wikidata_id": "Q11935346",
     "title": "Virgin of the Rocks",
     "artist": "Leonardo da Vinci",
@@ -193,5 +180,18 @@
     "latitude": 48.861111,
     "longitude": 2.335833,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20Da%20Vinci%20-%20Vergine%20delle%20Rocce%20%28Louvre%29.jpg"
+  },
+  {
+    "wikidata_id": "Q1217213",
+    "title": "Annunciation",
+    "artist": "Leonardo da Vinci",
+    "movement": "High Renaissance",
+    "museum": "Uffizi Gallery",
+    "is_private_collection": false,
+    "city": "Florence",
+    "country": "Italy",
+    "latitude": 43.768333333,
+    "longitude": 11.255277777,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annunciation%20%28Leonardo%29%20%28cropped%29.jpg"
   }
 ]

@@ -91,6 +91,19 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Selfportrait%20%28Rembrandt%20Harmensz.%20van%20Rijn%29%20-%20Nationalmuseum%20-%2022374.tif"
   },
   {
+    "wikidata_id": "Q18226128",
+    "title": "Self-portrait",
+    "artist": "Rembrandt van Rijn",
+    "movement": "Dutch Golden Age",
+    "museum": "Uffizi Gallery",
+    "is_private_collection": false,
+    "city": "Florence",
+    "country": "Italy",
+    "latitude": 43.768333333,
+    "longitude": 11.255277777,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%2C%20Self-portrait%2C%201668%E2%80%931669%2C%20Galleria%20degli%20Uffizi%2C%20Florence.jpg"
+  },
+  {
     "wikidata_id": "Q18573359",
     "title": "Apostle Peter",
     "artist": "Rembrandt van Rijn",
@@ -167,18 +180,5 @@
     "latitude": 40.779444444,
     "longitude": -73.963333333,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Standard%20Bearer%20%28Floris%20Soop%2C%201604%E2%80%931657%29%2C%20by%20Rembrandt%20van%20Rijn.jpg"
-  },
-  {
-    "wikidata_id": "Q18225459",
-    "title": "Portrait of a Lady with a Lap Dog",
-    "artist": "Rembrandt van Rijn",
-    "movement": "Dutch Golden Age",
-    "museum": "Art Gallery of Ontario",
-    "is_private_collection": false,
-    "city": "Toronto",
-    "country": "Canada",
-    "latitude": 43.653611111,
-    "longitude": -79.392777777,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20Harmensz%20van%20Rijn%20-%20Portrait%20of%20a%20Lady%20with%20a%20Lap%20Dog%20-%20Google%20Art%20Project.jpg"
   }
 ]
