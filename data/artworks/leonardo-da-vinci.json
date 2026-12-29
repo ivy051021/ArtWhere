@@ -143,19 +143,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%281452-1519%29%20%28copy%20after%29%20-%20The%20Last%20Supper%20-%20PCF31%20-%20Harris%20Manchester%20College.jpg"
   },
   {
-    "wikidata_id": "Q3829345",
-    "title": "Leda and the Swan",
-    "artist": "Leonardo da Vinci",
-    "movement": "High Renaissance",
-    "museum": "Uffizi Gallery",
-    "is_private_collection": false,
-    "city": "Florence",
-    "country": "Italy",
-    "latitude": 43.768333333,
-    "longitude": 11.255277777,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leda%20Melzi%20Uffizi.jpg"
-  },
-  {
     "wikidata_id": "Q972196",
     "title": "Saint Jerome in the Wilderness",
     "artist": "Leonardo da Vinci",
@@ -193,5 +180,18 @@
     "latitude": 43.768333333,
     "longitude": 11.255277777,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annunciation%20%28Leonardo%29%20%28cropped%29.jpg"
+  },
+  {
+    "wikidata_id": "Q119499276",
+    "title": "Saint John the Baptist",
+    "artist": "Leonardo da Vinci",
+    "movement": "High Renaissance",
+    "museum": "Ashmolean Museum",
+    "is_private_collection": false,
+    "city": "Oxford",
+    "country": "United Kingdom",
+    "latitude": 51.75556,
+    "longitude": -1.26056,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%281452-1519%29%20%28studio%20of%29%20-%20St%20John%20the%20Baptist%20-%20WA1937.102%20-%20Ashmolean%20Museum.jpg"
   }
 ]
