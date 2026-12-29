@@ -27,12 +27,12 @@
     "slug": "rembrandt",
     "label": "Rembrandt van Rijn",
     "movement": "Dutch Golden Age",
-    "count": 14
+    "count": 10
   },
   {
     "slug": "impressionism",
     "label": "Impressionism (Movement)",
     "movement": "Impressionism",
-    "count": 14
+    "count": 15
   }
 ]

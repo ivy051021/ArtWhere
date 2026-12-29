@@ -39,19 +39,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/WLA%20moma%20Monet%20Reflections%20of%20Clouds%20on%20the%20Water-Lily%20Pond.jpg"
   },
   {
-    "wikidata_id": "Q3234987",
-    "title": "Fishermen in Poissy",
-    "artist": "Claude Monet",
-    "movement": "Impressionism",
-    "museum": "Belvedere",
-    "is_private_collection": false,
-    "city": "Landstraße",
-    "country": "Austria",
-    "latitude": 48.191388888,
-    "longitude": 16.380833333,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20Angler%20auf%20der%20Seine%20bei%20Poissy%20-%201288%20-%20%C3%96sterreichische%20Galerie%20Belvedere.jpg"
-  },
-  {
     "wikidata_id": "Q3821170",
     "title": "Arm of the Seine near Giverny",
     "artist": "Claude Monet",
@@ -180,5 +167,31 @@
     "latitude": 47.501517502,
     "longitude": 8.730394267,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Sisley%20066.jpg"
+  },
+  {
+    "wikidata_id": "Q3795198",
+    "title": "The Japanese Footbridge",
+    "artist": "Claude Monet",
+    "movement": "Impressionism",
+    "museum": "Museum of Modern Art",
+    "is_private_collection": false,
+    "city": "Manhattan",
+    "country": "United States",
+    "latitude": 40.761444444,
+    "longitude": -73.977611111,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20The%20Japanese%20Footbridge.jpg"
+  },
+  {
+    "wikidata_id": "Q3231771",
+    "title": "The Poppy Field near Argenteuil",
+    "artist": "Claude Monet",
+    "movement": "Impressionism",
+    "museum": "Musée d'Orsay",
+    "is_private_collection": false,
+    "city": "7th arrondissement of Paris",
+    "country": "France",
+    "latitude": 48.859972,
+    "longitude": 2.326527,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20Poppy%20Field%20-%20Google%20Art%20Project.jpg"
   }
 ]
