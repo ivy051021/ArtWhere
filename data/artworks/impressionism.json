@@ -156,19 +156,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temp%C3%AAte%2C%20c%C3%B4tes%20de%20Belle-%C3%8Ele%20-%20Claude.jpg"
   },
   {
-    "wikidata_id": "Q3492138",
-    "title": "Under the Bridge of Hampton Court",
-    "artist": "Alfred Sisley",
-    "movement": "Impressionism",
-    "museum": "Building of the Winterthur Museum of Art",
-    "is_private_collection": false,
-    "city": "Winterthur",
-    "country": "Switzerland",
-    "latitude": 47.501517502,
-    "longitude": 8.730394267,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Sisley%20066.jpg"
-  },
-  {
     "wikidata_id": "Q3795198",
     "title": "The Japanese Footbridge",
     "artist": "Claude Monet",
@@ -193,5 +180,18 @@
     "latitude": 48.859972,
     "longitude": 2.326527,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20Poppy%20Field%20-%20Google%20Art%20Project.jpg"
+  },
+  {
+    "wikidata_id": "Q3793016",
+    "title": "Le Bassin d'Argenteuil",
+    "artist": "Claude Monet",
+    "movement": "Impressionism",
+    "museum": "Musée d'Orsay",
+    "is_private_collection": false,
+    "city": "7th arrondissement of Paris",
+    "country": "France",
+    "latitude": 48.859972,
+    "longitude": 2.326527,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20Bassin%20d%27Argenteuil%20-%20Google%20Art%20Project.jpg"
   }
 ]
