@@ -169,19 +169,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20Da%20Vinci%20-%20Vergine%20delle%20Rocce%20%28Louvre%29.jpg"
   },
   {
-    "wikidata_id": "Q1217213",
-    "title": "Annunciation",
-    "artist": "Leonardo da Vinci",
-    "movement": "High Renaissance",
-    "museum": "Uffizi Gallery",
-    "is_private_collection": false,
-    "city": "Florence",
-    "country": "Italy",
-    "latitude": 43.768333333,
-    "longitude": 11.255277777,
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annunciation%20%28Leonardo%29%20%28cropped%29.jpg"
-  },
-  {
     "wikidata_id": "Q119499276",
     "title": "Saint John the Baptist",
     "artist": "Leonardo da Vinci",
@@ -193,5 +180,18 @@
     "latitude": 51.75556,
     "longitude": -1.26056,
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%281452-1519%29%20%28studio%20of%29%20-%20St%20John%20the%20Baptist%20-%20WA1937.102%20-%20Ashmolean%20Museum.jpg"
+  },
+  {
+    "wikidata_id": "Q12730109",
+    "title": "Christ Carrying the Cross",
+    "artist": "Leonardo da Vinci",
+    "movement": "High Renaissance",
+    "museum": "http://www.wikidata.org/.well-known/genid/2cf0c247ff80d7c8e5c8e659707c8120",
+    "is_private_collection": false,
+    "city": null,
+    "country": null,
+    "latitude": null,
+    "longitude": null,
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20da%20Vinci%20%28attrib%29%20-%20Christ%20carrying%20the%20Cross.jpg"
   }
 ]
